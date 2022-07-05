@@ -216,7 +216,7 @@ int main() {
 		std::cout << "Cannot Opoen File!\n";
 		return -1;
 	}
-	//I made an dynamically located shared pointer array like the line below 
+	//I made an dynamically located shared pointer array like the line below check https://www.cppstories.com/2021/smartptr-array/
 	std::shared_ptr<int[]> ptr = std::make_unique<int[]>(2);
 	ptr[0] = 10;
 	ptr[1] = 20;
