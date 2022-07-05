@@ -216,10 +216,19 @@ int main() {
 		std::cout << "Cannot Opoen File!\n";
 		return -1;
 	}
-	std::shared_ptr<int> str = std::make_shared<int>(new int[2]);
-	*str = 1;
+	//I made an dynamically located shared pointer array like the line below 
+	std::shared_ptr<int[]> ptr = std::make_unique<int[]>(2);
+	ptr[0] = 10;
+	ptr[1] = 20;
 	
-	std::cout << *str << std::endl;
-	std::mt19937 rng(std::random_device()());
+	std::cout << "Shared Array Pointers: " << ptr[0] << " , " << ptr[1] << std::endl;
+	std::mt19937 rng;
+	rng.seed(std::random_device()());
+	std::uniform_int_distribution<int> dist(0, 1000);
+	for (int i = 0; i < 100; i++) {
+		std::cout << dist(rng) << ",";
+	}
+	std::cout << "\n";
+
 	return 0;
 }
