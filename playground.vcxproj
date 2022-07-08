@@ -134,7 +134,8 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp17</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\mazis\source\repos\C++\playground\dependencies;C:\Users\mazis\AppData\Local\Programs\Python\Python37\include;C:\Users\mazis\AppData\Local\Programs\Python\Python37\Lib\site-packages\numpy\core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)\dependencies;C:\Users\mazis\AppData\Local\Programs\Python\Python37\include;C:\Users\mazis\AppData\Local\Programs\Python\Python37\Lib\site-packages\numpy\core\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
